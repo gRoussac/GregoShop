@@ -78,7 +78,7 @@
     "webpack": "^5.111.1",
     "webpack-bundle-analyzer": "^4.10.2",
     "webpack-cli": "^5.1.4",
-    "webpack-dev-server": "^5.2.6",
+    "webpack-dev-server": "^6.2.1",
     "webpack-font-preload-plugin": "^1.5.0",
     "webpack-merge": "^6.0.1",
     "webpack-remove-empty-scripts": "^1.0.4",
